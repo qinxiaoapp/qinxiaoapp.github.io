@@ -28,6 +28,8 @@ var _banpick = (function () {
             { nid: "empty2", names: { en: "empty2", cn: "empty2", tw: "empty2" }, thumbnail: "000_default.png" },
             { nid: "empty3", names: { en: "empty3", cn: "empty3", tw: "empty3" }, thumbnail: "000_default.png" },
 
+            { nid: "Reiga", names: { en: "Reiga", cn: "黎加", tw: "黎加" }, thumbnail: "43_Reiga.png" },
+            { nid: "Sanger", names: { en: "Sanger", cn: "桑格", tw: "桑格" }, thumbnail: "43_Sanger.png" },
             { nid: "HeavenDefier", names: { en: "Heaven Defier", cn: "辉黯逆命者", tw: "輝黯逆命者" }, thumbnail: "42_HeavenDefier.png" },
             { nid: "Cybele", names: { en: "Cybele", cn: "西布莉", tw: "西佈莉" }, thumbnail: "41_Cybele.png" },
             { nid: "Bianca", names: { en: "Bianca", cn: "贝安卡", tw: "貝安卡" }, thumbnail: "41_Bianca.png" },
