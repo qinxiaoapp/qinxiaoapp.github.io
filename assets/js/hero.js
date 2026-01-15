@@ -29,6 +29,8 @@ var _banpick = (function () {
             { nid: "empty2", names: { en: "empty2", cn: "empty2", tw: "empty2" }, thumbnail: "000_default.png" },
             { nid: "empty3", names: { en: "empty3", cn: "empty3", tw: "empty3" }, thumbnail: "000_default.png" },
 
+            { nid: "Lynn", names: { en: "Lynn", cn: "琳", tw: "琳" }, thumbnail: "45_Lynn.png" },
+            { nid: "Taj", names: { en: "Taj", cn: "达奇", tw: "達奇" }, thumbnail: "45_Taj.png" },
             { nid: "Reisalin", names: { en: "Reiga", cn: "莱莎琳", tw: "萊莎琳" }, thumbnail: "44_Reisalin.png" },
             { nid: "Lila", names: { en: "Lila", cn: "莉拉德西亚斯", tw: "莉拉德西亞斯" }, thumbnail: "44_Lila.png" },
             { nid: "Klaudia", names: { en: "Klaudia", cn: "科洛蒂娅", tw: "科洛蒂婭" }, thumbnail: "44_Klaudia.png" },
