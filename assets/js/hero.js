@@ -27,9 +27,17 @@ var _banpick = (function () {
             { nid: "yulia", names: { en: "yulia", cn: "尤利娅", tw: "尤利娅" }, thumbnail: "0_yulia.png" },
             { nid: "bozel", names: { en: "bozel", cn: "波赞鲁", tw: "波贊魯" }, thumbnail: "0_bozel.png" },
             { nid: "rachel", names: { en: "rachel", cn: "蕾伽尔", tw: "蕾伽爾" }, thumbnail: "0_rachel.png" },
+            { nid: "omega", names: { en: "omega", cn: "欧米伽", tw: "歐米伽" }, thumbnail: "0_omega.png" },
             { nid: "empty2", names: { en: "empty2", cn: "empty2", tw: "empty2" }, thumbnail: "000_default.png" },
             { nid: "empty3", names: { en: "empty3", cn: "empty3", tw: "empty3" }, thumbnail: "000_default.png" },
 
+            { nid: "Sallune", names: { en: "Sallune", cn: "沙律", tw: "沙律" }, thumbnail: "46_Sallune.png" },
+            { nid: "Ashi", names: { en: "Ashi", cn: "雅希", tw: "雅希" }, thumbnail: "46_Ashi.png" },
+            { nid: "DBoy", names: { en: "DBoy", cn: "迪波威", tw: "迪波威" }, thumbnail: "46_DBoy.png" },
+            { nid: "ShinyaAiba", names: { en: "ShinyaAiba", cn: "相羽新也", tw: "相羽新也" }, thumbnail: "46_ShinyaAiba.png" },
+            { nid: "MiyukiAiba", names: { en: "MiyukiAiba", cn: "相羽美雪", tw: "相羽美雪" }, thumbnail: "46_MiyukiAiba.png" },
+            { nid: "Ora", names: { en: "Ora", cn: "奥拉", tw: "奧拉" }, thumbnail: "46_Ora.png" },
+            { nid: "Ranka", names: { en: "Ranka", cn: "兰卡", tw: "蘭卡" }, thumbnail: "46_Ranka.png" },
             { nid: "Mullin", names: { en: "Mullin", cn: "穆宁", tw: "穆寧" }, thumbnail: "45_Mullin.png" },
             { nid: "PureZerida", names: { en: "PureZerida", cn: "初真泽瑞达", tw: "初真澤瑞達" }, thumbnail: "45_PureZerida.png" },
             { nid: "Lynn", names: { en: "Lynn", cn: "琳", tw: "琳" }, thumbnail: "45_Lynn.png" },
@@ -204,7 +212,6 @@ var _banpick = (function () {
             { nid: "listell", names: { en: "listell", cn: "妮丝蒂尔", tw: "妮絲蒂爾" }, thumbnail: "0_listell.png" },
             { nid: "maiya", names: { en: "maiya", cn: "梅雅", tw: "梅雅" }, thumbnail: "0_maiya.png" },
             { nid: "noemi", names: { en: "noemi", cn: "诺埃米", tw: "諾埃米" }, thumbnail: "0_noemi.png" },
-            { nid: "omega", names: { en: "omega", cn: "欧米伽", tw: "歐米伽" }, thumbnail: "0_omega.png" },
             { nid: "rainforce", names: { en: "rainforce", cn: "雷因法鲁斯", tw: "雷因法魯斯" }, thumbnail: "0_rainforce.png" },
             { nid: "rean", names: { en: "rean", cn: "黎恩", tw: "黎恩" }, thumbnail: "0_rean.png" },
             { nid: "renata", names: { en: "renata", cn: "蕾娜塔", tw: "蕾娜塔" }, thumbnail: "0_renata.png" },
@@ -309,7 +316,8 @@ var _banpick = (function () {
             (function () {
                 for (var t = "", o = 0; o < i.length; o++) {
                     var a = i[o].names[e];
-                    var heroFactionClassName = 'faction-' + i[o].nid;
+                    //var heroFactionClassName = 'faction-' + i[o].nid;
+                    var heroFactionClassName = '';
                     t += '<div class="char-node ' + heroFactionClassName + '" data-name="' + i[o].nid + '"><div class="img"><img src="' + n + i[o].thumbnail + '"/></div><div class="title">' + a + "</div></div>";
                 }
                 $("#char_selectlist").html(t),
