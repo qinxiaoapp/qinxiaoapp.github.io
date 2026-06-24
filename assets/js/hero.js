@@ -30,7 +30,10 @@ var _banpick = (function () {
             { nid: "omega", names: { en: "omega", cn: "欧米伽", tw: "歐米伽" }, thumbnail: "0_omega.png" },
             { nid: "empty2", names: { en: "empty2", cn: "empty2", tw: "empty2" }, thumbnail: "000_default.png" },
             { nid: "empty3", names: { en: "empty3", cn: "empty3", tw: "empty3" }, thumbnail: "000_default.png" },
-
+           
+            { nid: "Banshee", names: { en: "Banshee", cn: "狺", tw: "狺" }, thumbnail: "47_Banshee.png" },
+            { nid: "Kumo", names: { en: "Kumo", cn: "阿云", tw: "阿雲" }, thumbnail: "47_Kumo.png" },
+            { nid: "TidalVindicator", names: { en: "TidalVindicator", cn: "骁浪驭虹使", tw: "驍浪馭虹使" }, thumbnail: "47_TidalVindicator.png" },
             { nid: "Sallune", names: { en: "Sallune", cn: "沙律", tw: "沙律" }, thumbnail: "46_Sallune.png" },
             { nid: "Ashi", names: { en: "Ashi", cn: "雅希", tw: "雅希" }, thumbnail: "46_Ashi.png" },
             { nid: "DBoy", names: { en: "DBoy", cn: "迪波威", tw: "迪波威" }, thumbnail: "46_DBoy.png" },
