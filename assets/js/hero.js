@@ -21,18 +21,18 @@ var _banpick = (function () {
             // { nid: "sigma", names: { en: "sigma", cn: "西格玛", tw: "西格瑪" }, thumbnail: "0_sigma.png" },
             // { nid: "elwin", names: { en: "elwin", cn: "艾尔文", tw: "艾爾文" }, thumbnail: "0_elwin.png" },
             // { nid: "lanford", names: { en: "lanford", cn: "兰芳特", tw: "蘭芳特" }, thumbnail: "0_lanford.png" },
-            { nid: "tiaris", names: { en: "tiaris", cn: "蒂亚莉丝", tw: "蒂亞莉絲" }, thumbnail: "0_tiaris.png" },
-            { nid: "landius", names: { en: "landius", cn: "兰迪乌斯", tw: "蘭迪烏斯" }, thumbnail: "0_landius.png" },
+            { nid: "tiaris", names: { en: "tiaris", cn: "蒂亚莉丝", tw: "蒂亞莉絲" }, thumbnail: "0_tiaris.png", role:"H"},
+            { nid: "landius", names: { en: "landius", cn: "兰迪乌斯", tw: "蘭迪烏斯" }, thumbnail: "0_landius.png", role:"T"},
             { nid: "luna", names: { en: "luna", cn: "露娜", tw: "露娜" }, thumbnail: "0_luna.png" },
             { nid: "yulia", names: { en: "yulia", cn: "尤利娅", tw: "尤利娅" }, thumbnail: "0_yulia.png" },
             { nid: "bozel", names: { en: "bozel", cn: "波赞鲁", tw: "波贊魯" }, thumbnail: "0_bozel.png" },
             { nid: "rachel", names: { en: "rachel", cn: "蕾伽尔", tw: "蕾伽爾" }, thumbnail: "0_rachel.png" },
             { nid: "omega", names: { en: "omega", cn: "欧米伽", tw: "歐米伽" }, thumbnail: "0_omega.png" },
-            { nid: "jugler", names: { en: "jugler", cn: "古巨拉", tw: "古巨拉" }, thumbnail: "0_jugler.png" },
+            { nid: "jugler", names: { en: "jugler", cn: "古巨拉", tw: "古巨拉" }, thumbnail: "0_jugler.png", role:"T"},
             { nid: "shelaniel", names: { en: "shelf", cn: "雪露法妮尔", tw: "雪露法妮爾" }, thumbnail: "0_shelaniel.png" },
-            { nid: "empty1", names: { en: "empty1", cn: "empty1", tw: "empty1" }, thumbnail: "000_default.png" },
-            { nid: "empty2", names: { en: "empty2", cn: "empty2", tw: "empty2" }, thumbnail: "000_default.png" },
-            { nid: "empty3", names: { en: "empty3", cn: "empty3", tw: "empty3" }, thumbnail: "000_default.png" },
+            { nid: "empty1", names: { en: "TBD1", cn: "待定1", tw: "待定1" }, thumbnail: "000_default.png" },
+            { nid: "empty2", names: { en: "TBD2", cn: "待定2", tw: "待定2" }, thumbnail: "000_default.png" },
+            { nid: "empty3", names: { en: "TBD3", cn: "待定3", tw: "待定3" }, thumbnail: "000_default.png" },
            
             { nid: "Ashlyn", names: { en: "Ashlyn", cn: "艾什琳", tw: "艾什琳" }, thumbnail: "49_Ashlyn.png" },
             { nid: "Thunderaythan", names: { en: "Thunder", cn: "桑德雷萨", tw: "桑德雷薩" }, thumbnail: "49_Thunderaythan.png" },
@@ -44,7 +44,7 @@ var _banpick = (function () {
             { nid: "Gai", names: { en: "Gai", cn: "夜叉王凯", tw: "夜叉王凱" }, thumbnail: "48_Gai.png" },
             { nid: "Shurato", names: { en: "Shurato", cn: "修罗王秋亚人", tw: "修羅王秋亞人" }, thumbnail: "48_Shurato.png" },
             { nid: "Banshee", names: { en: "Banshee", cn: "狺", tw: "狺" }, thumbnail: "47_Banshee.png" },
-            { nid: "Kumo", names: { en: "Kumo", cn: "阿云", tw: "阿雲" }, thumbnail: "47_Kumo.png" },
+            { nid: "Kumo", names: { en: "Kumo", cn: "阿云", tw: "阿雲" }, thumbnail: "47_Kumo.png", role:"H" },
             { nid: "TidalVindicator", names: { en: "Ange", cn: "骁浪驭虹使", tw: "驍浪馭虹使" }, thumbnail: "47_TidalVindicator.png" },
             // { nid: "Sallune", names: { en: "Sallune", cn: "沙律", tw: "沙律" }, thumbnail: "46_Sallune.png" },
             { nid: "Ashi", names: { en: "Ashi", cn: "雅希", tw: "雅希" }, thumbnail: "46_Ashi.png" },
@@ -64,7 +64,7 @@ var _banpick = (function () {
             // { nid: "Sanger", names: { en: "Sanger", cn: "桑格", tw: "桑格" }, thumbnail: "43_Sanger.png" },
             { nid: "HeavenDefier", names: { en: "Sonya", cn: "辉黯逆命者", tw: "輝黯逆命者" }, thumbnail: "42_HeavenDefier.png" },
             // { nid: "Cybele", names: { en: "Cybele", cn: "西布莉", tw: "西佈莉" }, thumbnail: "41_Cybele.png" },
-            { nid: "Bianca", names: { en: "Bianca", cn: "贝安卡", tw: "貝安卡" }, thumbnail: "41_Bianca.png" },
+            { nid: "Bianca", names: { en: "Bianca", cn: "贝安卡", tw: "貝安卡" }, thumbnail: "41_Bianca.png", role:"T" },
             { nid: "Humbaba", names: { en: "Humbaba", cn: "蝴姆巴巴", tw: "蝴姆巴巴" }, thumbnail: "41_Humbaba.png" },
             { nid: "Rapier", names: { en: "Rapier", cn: "蕾贝尔", tw: "蕾貝爾" }, thumbnail: "40_Rapier.png" },
             { nid: "Sharikh", names: { en: "Sharikh", cn: "沙里克", tw: "沙裡克" }, thumbnail: "40_Sharikh.png" },
@@ -84,7 +84,7 @@ var _banpick = (function () {
             // { nid: "MarieRose", names: { en: "Marie Rose", cn: "玛莉萝丝", tw: "瑪莉蘿絲" }, thumbnail: "34_MarieRose.png" },
             { nid: "Randele", names: { en: "Randele", cn: "兰黛尔", tw: "蘭黛爾" }, thumbnail: "33_Randele.png" },
             { nid: "Hibiscus", names: { en: "Hibiscus", cn: "断翼鸟", tw: "斷翼鳥" }, thumbnail: "33_Hibiscus.png" },
-            { nid: "DragonSlayer", names: { en: "DragonSlayer", cn: "炎龙破灭者", tw: "炎龍破滅者" }, thumbnail: "32_DragonSlayer.png" },
+            { nid: "DragonSlayer", names: { en: "DragonSlayer", cn: "炎龙破灭者", tw: "炎龍破滅者" }, thumbnail: "32_DragonSlayer.png", role:"T" },
             // { nid: "Safreen", names: { en: "Safreen", cn: "萨芙琳", tw: "薩芙琳" }, thumbnail: "31_Safreen.png" },
             { nid: "Nornorin", names: { en: "Nornorin", cn: "诺诺琳", tw: "諾諾琳" }, thumbnail: "31_Nornorin.png" },
             // { nid: "Ilia", names: { en: "Ilia", cn: "伊莉娅", tw: "伊莉婭" }, thumbnail: "30_Ilia.png" },
@@ -97,10 +97,10 @@ var _banpick = (function () {
             { nid: "brightsummoner", names: { en: "Brightsummoner", cn: "辉耀圣召使", tw: "輝耀聖召使" }, thumbnail: "27_brightsummoner.png" },
             // { nid: "seraphina", names: { en: "Seraphina", cn: "塞拉菲娜", tw: "塞拉菲娜" }, thumbnail: "26_seraphina.png" },
             { nid: "virelia", names: { en: "Virelia", cn: "薇莉娅", tw: "薇莉婭" }, thumbnail: "26_virelia.png" },
-            { nid: "celica", names: { en: "Celica", cn: "赛利卡", tw: "賽利卡" }, thumbnail: "25_celica.png" },
-            { nid: "ymir", names: { en: "Ymir", cn: "尤弥尔", tw: "尤彌尔" }, thumbnail: "25_ymir.png" },
+            { nid: "celica", names: { en: "Celica", cn: "赛利卡", tw: "賽利卡", role:"H" }, thumbnail: "25_celica.png" },
+            { nid: "ymir", names: { en: "Ymir", cn: "尤弥尔", tw: "尤彌尔", role:"T" }, thumbnail: "25_ymir.png" },
             // { nid: "tabres", names: { en: "Tabres", cn: "塔布莉丝", tw: "塔佈莉絲" }, thumbnail: "24_tabres.png" },
-            { nid: "tyrantel", names: { en: "Tyrantel", cn: "泰兰提尔", tw: "泰蘭提爾" }, thumbnail: "24_tyrantel.png" },
+            { nid: "tyrantel", names: { en: "Tyrantel", cn: "泰兰提尔", tw: "泰蘭提爾", role:"T" }, thumbnail: "24_tyrantel.png" },
             { nid: "sovereignoficeabyss", names: { en: "IceAbyss", cn: "冰渊凌御者", tw: "冰淵淩禦者" }, thumbnail: "23_sovereignoficeabyss.png" },
             // { nid: "sho", names: { en: "Sho", cn: "深町晶", tw: "深町晶" }, thumbnail: "22_sho.png" },
             // { nid: "archanfel", names: { en: "Archanfel", cn: "阿卡菲尔", tw: "阿卡菲爾" }, thumbnail: "22_archanfel.png" },
@@ -165,14 +165,14 @@ var _banpick = (function () {
             // { nid: "liza", names: { en: "Liza", cn: "丽莎", tw: "麗莎" }, thumbnail: "1_liza.webp" },
             // { nid: "emperorlovina", names: { en: "Emperor Lovina", cn: "洛维奈尔大帝", tw: "洛維奈爾大帝" }, thumbnail: "0_emperor.webp" },
             // { nid: "arksaint", names: { en: "Saintess of the Ark", cn: "方舟圣女", tw: "方舟聖女" }, thumbnail: "0_arksaint.webp" },
-            { nid: "elma", names: { en: "Elma", cn: "艾尔玛", tw: "艾爾瑪" }, thumbnail: "0_elma.webp" },
+            { nid: "elma", names: { en: "Elma", cn: "艾尔玛", tw: "艾爾瑪", role:"H" }, thumbnail: "0_elma.webp" },
             // { nid: "kertesz", names: { en: "Kertesz", cn: "凯尔蒂斯", tw: "凱爾蒂斯" }, thumbnail: "0_kertesz.webp" },
             { nid: "wehttam", names: { en: "Wehttam", cn: "维坦", tw: "維坦" }, thumbnail: "0_wetham.webp" },
             // { nid: "verner", names: { en: "Verner", cn: "维尔纳", tw: "維爾納" }, thumbnail: "0_verner.webp" },
             // { nid: "mariandel", names: { en: "Mariandel", cn: "玛丽安蒂尔", tw: "瑪麗安蒂爾" }, thumbnail: "0_mariandel.webp" },
             // { nid: "transcendent", names: { en: "Transcend Giz", cn: "超越之人", tw: "超越之人" }, thumbnail: "0_transcendent.webp" },
             // { nid: "alpha", names: { en: "Alpha", cn: "阿尔法", tw: "阿爾法" }, thumbnail: "0_alpha.webp" },
-            { nid: "christiane", names: { en: "Christiane", cn: "克里斯蒂安妮", tw: "克里斯蒂安妮" }, thumbnail: "0_christiane.png" },
+            { nid: "christiane", names: { en: "Christiane", cn: "克里斯蒂安妮", tw: "克里斯蒂安妮", role:"T" }, thumbnail: "0_christiane.png" },
             // { nid: "suzette", names: { en: "Suzette", cn: "修杰特", tw: "修傑特" }, thumbnail: "0_suzette.png" },
             // { nid: "mu", names: { en: "Mu (Jasmine)", cn: "茉", tw: "茉" }, thumbnail: "0_mu.png" },
             // { nid: "epsilon", names: { en: "Epsilon", cn: "伊普西龙", tw: "伊普西龍" }, thumbnail: "0_epsilon.png" },
@@ -190,11 +190,11 @@ var _banpick = (function () {
             // { nid: "wataru", names: { en: "Ikusabe Wataru", cn: "战部渡", tw: "戰部渡" }, thumbnail: "0_wataru.png" },
             // { nid: "himiko", names: { en: "Shinobibe Himiko", cn: "忍部火美子", tw: "忍部火美子" }, thumbnail: "0_himiko.png" },
             // { nid: "shibaraku", names: { en: "Tsurugibe Shibaraku", cn: "剑部武一郎", tw: "劍部武一郎" }, thumbnail: "1_shibaraku.png" },
-            { nid: "hilda", names: { en: "Hilda", cn: "希尔达", tw: "希爾達" }, thumbnail: "0_hilda.png" },
+            { nid: "hilda", names: { en: "Hilda", cn: "希尔达", tw: "希爾達", role:"T" }, thumbnail: "0_hilda.png" },
             // { nid: "werner", names: { en: "Werner", cn: "沃尔纳", tw: "沃爾納" }, thumbnail: "0_werner.png" },
             // { nid: "lolijess", names: { en: "Light of Genesis", cn: "降生之光", tw: "降生之光" }, thumbnail: "0_lolijess.png" },
             // { nid: "mariel", names: { en: "Mariel", cn: "玛丽埃尔", tw: "瑪麗埃爾" }, thumbnail: "0_mariel.png" },
-            { nid: "rozenciel", names: { en: "Rozenciel", cn: "罗泽希尔", tw: "羅澤希爾" }, thumbnail: "0_rozenciel.png" },
+            { nid: "rozenciel", names: { en: "Rozenciel", cn: "罗泽希尔", tw: "羅澤希爾", role:"H" }, thumbnail: "0_rozenciel.png" },
             // { nid: "clotaire", names: { en: "Clotaire", cn: "克洛泰尔", tw: "克洛泰爾" }, thumbnail: "0_clotaire.png" },
             // { nid: "ainz", names: { en: "ainz", cn: "安兹·乌尔·恭", tw: "安茲·烏爾·恭" }, thumbnail: "0_ainz.png" },
             { nid: "aka", names: { en: "akaya", cn: "阿卡娅", tw: "阿卡婭" }, thumbnail: "0_aka.png" },
@@ -207,7 +207,7 @@ var _banpick = (function () {
             { nid: "betty", names: { en: "betty", cn: "贝蒂", tw: "貝蒂" }, thumbnail: "0_betty.png" },
             // { nid: "brenda", names: { en: "brenda", cn: "布琳达", tw: "布琳達" }, thumbnail: "0_brenda.png" },
             // { nid: "clarett", names: { en: "clarett", cn: "克拉蕾特", tw: "克拉蕾特" }, thumbnail: "0_clarett.png" },
-            { nid: "deedlit", names: { en: "deedlit", cn: "蒂德莉特", tw: "蒂德莉特" }, thumbnail: "0_deedlit.png" },
+            { nid: "deedlit", names: { en: "deedlit", cn: "蒂德莉特", tw: "蒂德莉特", role:"H" }, thumbnail: "0_deedlit.png" },
             // { nid: "emilia", names: { en: "emilia", cn: "艾米莉亚", tw: "艾米莉亞" }, thumbnail: "0_emilia.png" },
             // { nid: "estelle", names: { en: "estelle", cn: "艾丝蒂尔", tw: "艾絲蒂爾" }, thumbnail: "0_estelle.png" },
             // {{ nid: "florentia", names: { en: "florentia", cn: "弗洛朗蒂娅", tw: "弗洛朗蒂婭" }, thumbnail: "0_florentia.png" },
@@ -221,7 +221,7 @@ var _banpick = (function () {
             // { nid: "kurama", names: { en: "kurama", cn: "藏马", tw: "藏馬" }, thumbnail: "0_kurama.png" },
             // { nid: "lambda", names: { en: "lambda", cn: "拉姆达", tw: "拉姆達" }, thumbnail: "0_lambda.png" },
             // { nid: "leonhardt", names: { en: "leonhardt", cn: "莱恩哈特", tw: "莱恩哈特" }, thumbnail: "0_leonhardt.png" },
-            { nid: "liana", names: { en: "liana", cn: "莉亚娜", tw: "莉亞娜" }, thumbnail: "0_liana.png" },
+            { nid: "liana", names: { en: "liana", cn: "莉亚娜", tw: "莉亞娜", role:"H" }, thumbnail: "0_liana.png" },
             // { nid: "licorice", names: { en: "licorice", cn: "丽可丽丝", tw: "麗可麗絲" }, thumbnail: "0_licorice.png" },
             // { nid: "listell", names: { en: "listell", cn: "妮丝蒂尔", tw: "妮絲蒂爾" }, thumbnail: "0_listell.png" },
             // { nid: "maiya", names: { en: "maiya", cn: "梅雅", tw: "梅雅" }, thumbnail: "0_maiya.png" },
@@ -287,6 +287,8 @@ var _banpick = (function () {
         l = 0,
         u = 0,
         actionHistory = [],
+        placeholderIds = ["empty1", "empty2", "empty3"],
+        placeholderTarget = null,
         c = [
             { target: 1, type: "ban", amt: 1, label: "first", text: { en: "Ban 1 unit from Player 1's Box", cn: "从P1 Ban 1 位人物", tw: "從P1 Ban 1 位人物" } },
             { target: 2, type: "ban", amt: 1, label: "first", text: { en: "Ban 1 unit from Player 2's Box", cn: "从P2 Ban 1 位人物", tw: "從P2 Ban 1 位人物" } },
@@ -327,12 +329,22 @@ var _banpick = (function () {
             }
         })(),
             (function () {
-                for (var t = "", o = 0; o < i.length; o++) {
-                    var a = i[o].names[e];
-                    t += '<div class="char-node" data-name="' + i[o].nid + '"><div class="img"><img src="' + n + i[o].thumbnail + '"/></div><div class="title">' + a + "</div></div>";
+                var selectionHeroes = i.filter(function (t) {
+                        return -1 === placeholderIds.indexOf(t.nid);
+                    }).concat(i.filter(function (t) {
+                        return -1 !== placeholderIds.indexOf(t.nid);
+                    })),
+                    placeholderOptions = "";
+                for (var t = "", o = 0; o < selectionHeroes.length; o++) {
+                    var a = selectionHeroes[o].names[e];
+                    t += '<div class="char-node" data-name="' + selectionHeroes[o].nid + '"><div class="img"><img src="' + n + selectionHeroes[o].thumbnail + '"/></div><div class="title">' + a + "</div></div>";
+                    -1 === placeholderIds.indexOf(selectionHeroes[o].nid) &&
+                        (placeholderOptions += '<div class="placeholder-option" data-name="' + selectionHeroes[o].nid + '"><div class="img"><img src="' + n + selectionHeroes[o].thumbnail + '"/></div><div class="title">' + a + "</div></div>");
                 }
                 $("#char_selectlist").html(t),
+                    $("#placeholder_selectlist").html(placeholderOptions),
                     $("#box_maker").popup({ opacity: 0.7, transition: "all 0.3s" }),
+                    $("#placeholder_picker").popup({ opacity: 0.7, transition: "all 0.3s" }),
                     $("#panel_import").popup({ opacity: 0.7, transition: "all 0.3s" }),
                     $("#panel_export").popup({
                         opacity: 0.7,
@@ -346,6 +358,16 @@ var _banpick = (function () {
                         t.preventDefault(), t.stopPropagation();
                         var e = $(".char-node.selected").length;
                         !$(this).hasClass("selected") && e < 15 ? $(this).addClass("selected") : $(this).removeClass("selected"), b();
+                    }),
+                    $(".placeholder-option").on("click", function (t) {
+                        if ((t.preventDefault(), t.stopPropagation(), null !== placeholderTarget && !$(this).hasClass("unavailable"))) {
+                            var o = g($(this).attr("data-name"))[0];
+                            $(placeholderTarget).attr("data-name", o.nid).addClass("placeholder-pick"),
+                                $(placeholderTarget).find("img").attr("src", n + o.thumbnail).attr("alt", o.names[e]),
+                                sortBoxByRole($(placeholderTarget).closest(".bp-sim")),
+                                $("#placeholder_picker").popup("hide"),
+                                (placeholderTarget = null);
+                        }
                     }),
                     $("#box_clear").on("click", function (t) {
                         t.preventDefault(), t.stopPropagation(), w();
@@ -465,8 +487,22 @@ var _banpick = (function () {
                         null != e && r.splice(e, 1), k();
                     })(e);
             }),
+            $(".bp-sim").on("click", ".bpchar-node[data-placeholder]", function (t) {
+                var e = $(this).closest(".bp-sim");
+                if (!e.hasClass("matched") && !e.hasClass("end")) {
+                    t.preventDefault(), t.stopImmediatePropagation(), (placeholderTarget = this);
+                    var n = {};
+                    e.find(".bpchar-node").not(this).each(function () {
+                        n[$(this).attr("data-name")] = !0;
+                    }),
+                        $("#placeholder_selectlist .placeholder-option").each(function () {
+                            $(this).toggleClass("unavailable", !0 === n[$(this).attr("data-name")]);
+                        }),
+                        $("#placeholder_picker").popup("show");
+                }
+            }),
             $(".bp-sim").on("click", ".bpchar-node", function (t) {
-                if (l >= c.length) return;
+                if (!$(this).closest(".bp-sim").hasClass("matched") || !$(this).closest(".bp-sim").hasClass("active") || l >= c.length) return;
                 var e = c[l];
                 $(this).addClass(e.type + " " + e.label),
                     actionHistory.push({ node: this, step: l }),
@@ -527,10 +563,24 @@ var _banpick = (function () {
     }
     function T(t, e) {
         for (var i = '<div class="bp-playerbox">', r = v(e)[0], s = 0; s < r.units.length; s++) {
-            var l = g(r.units[s]);
-            i += '<div class="bpchar-node" data-name="' + l[0].nid + '"><div class="img"><img src="' + n + l[0].thumbnail + '"/></div></div>';
+            var l = g(r.units[s]),
+                u = -1 !== placeholderIds.indexOf(l[0].nid);
+            i += '<div class="bpchar-node' + (u ? " placeholder-slot" : "") + '" data-name="' + l[0].nid + '"' + (u ? ' data-placeholder="' + l[0].nid + '"' : "") + '><div class="img"><img src="' + n + l[0].thumbnail + '"/></div></div>';
         }
-        (i += "</div>"), $("#box_" + t).html(i), $("#box_" + t).attr("data-box_name", r.name), $("#box_" + t).attr("data-box_bid", r.bid), "p1" == t && (o = !0), "p2" == t && (a = !0);
+        (i += "</div>"), $("#box_" + t).html(i), sortBoxByRole($("#box_" + t)), $("#box_" + t).attr("data-box_name", r.name), $("#box_" + t).attr("data-box_bid", r.bid), "p1" == t && (o = !0), "p2" == t && (a = !0);
+    }
+    function sortBoxByRole(t) {
+        var e = t.find(".bp-playerbox"),
+            n = e.find(".bpchar-node").get().map(function (t, e) {
+                var n = g($(t).attr("data-name"))[0],
+                    i = n && (n.Role || n.role || (n.names && (n.names.Role || n.names.role))),
+                    r = i ? String(i).trim().toUpperCase() : "";
+                return { node: t, index: e, rank: "T" === r ? 0 : "H" === r ? 1 : 2 };
+            });
+        n.sort(function (t, e) {
+            return t.rank - e.rank || t.index - e.index;
+        });
+        for (var i = 0; i < n.length; i++) e.append(n[i].node);
     }
     function C() {
         o && a ? $("#box_matchp12").removeClass("disable") : $("#box_matchp12").addClass("disable");
