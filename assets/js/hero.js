@@ -6,7 +6,7 @@ var _banpick = (function () {
         i = [
             // { nid: "almeda", names: { en: "almeda", cn: "艾梅达", tw: "艾梅達" }, thumbnail: "3_almeda.png" },
             // { nid: "bernhardt", names: { en: "bernhardt", cn: "巴恩哈特", tw: "巴恩哈特" }, thumbnail: "0_bernhardt.png" },
-            { nid: "leon", names: { en: "leon", cn: "利昂", tw: "利昂" }, thumbnail: "0_leon.png" },
+            // { nid: "leon", names: { en: "leon", cn: "利昂", tw: "利昂" }, thumbnail: "0_leon.png" },
             // { nid: "matthew", names: { en: "matthew", cn: "马修", tw: "馬修" }, thumbnail: "3_matthew.png" },
             // { nid: "ledin", names: { en: "ledin", cn: "雷丁", tw: "雷丁" }, thumbnail: "0_ledin.png" },
             // { nid: "grenier", names: { en: "grenier", cn: "格尼尔", tw: "格尼爾" }, thumbnail: "3_grenier.png" },
@@ -20,7 +20,7 @@ var _banpick = (function () {
             // { nid: "altemuller", names: { en: "altemuller", cn: "亚鲁特缪拉", tw: "亞魯特繆拉" }, thumbnail: "0_altemuller.png" },
             // { nid: "sigma", names: { en: "sigma", cn: "西格玛", tw: "西格瑪" }, thumbnail: "0_sigma.png" },
             // { nid: "elwin", names: { en: "elwin", cn: "艾尔文", tw: "艾爾文" }, thumbnail: "0_elwin.png" },
-            { nid: "lanford", names: { en: "lanford", cn: "兰芳特", tw: "蘭芳特" }, thumbnail: "0_lanford.png" },
+            // { nid: "lanford", names: { en: "lanford", cn: "兰芳特", tw: "蘭芳特" }, thumbnail: "0_lanford.png" },
             { nid: "tiaris", names: { en: "tiaris", cn: "蒂亚莉丝", tw: "蒂亞莉絲" }, thumbnail: "0_tiaris.png" },
             { nid: "landius", names: { en: "landius", cn: "兰迪乌斯", tw: "蘭迪烏斯" }, thumbnail: "0_landius.png" },
             { nid: "luna", names: { en: "luna", cn: "露娜", tw: "露娜" }, thumbnail: "0_luna.png" },
@@ -57,7 +57,7 @@ var _banpick = (function () {
             { nid: "Lynn", names: { en: "Lynn", cn: "琳", tw: "琳" }, thumbnail: "45_Lynn.png" },
             { nid: "Taj", names: { en: "Taj", cn: "达奇", tw: "達奇" }, thumbnail: "45_Taj.png" },
             { nid: "Reisalin", names: { en: "Reisalin", cn: "莱莎琳", tw: "萊莎琳" }, thumbnail: "44_Reisalin.png" },
-            { nid: "Lila", names: { en: "Lila", cn: "莉拉德西亚斯", tw: "莉拉德西亞斯" }, thumbnail: "44_Lila.png" },
+            // { nid: "Lila", names: { en: "Lila", cn: "莉拉德西亚斯", tw: "莉拉德西亞斯" }, thumbnail: "44_Lila.png" },
             // { nid: "Klaudia", names: { en: "Klaudia", cn: "科洛蒂娅", tw: "科洛蒂婭" }, thumbnail: "44_Klaudia.png" },
             { nid: "Reiga", names: { en: "Reiga", cn: "黎加", tw: "黎加" }, thumbnail: "43_Reiga.png" },
             // { nid: "Sanger", names: { en: "Sanger", cn: "桑格", tw: "桑格" }, thumbnail: "43_Sanger.png" },
@@ -84,9 +84,9 @@ var _banpick = (function () {
             { nid: "Randele", names: { en: "Randele", cn: "兰黛尔", tw: "蘭黛爾" }, thumbnail: "33_Randele.png" },
             { nid: "Hibiscus", names: { en: "Hibiscus", cn: "断翼鸟", tw: "斷翼鳥" }, thumbnail: "33_Hibiscus.png" },
             { nid: "DragonSlayer", names: { en: "DragonSlayer", cn: "炎龙破灭者", tw: "炎龍破滅者" }, thumbnail: "32_DragonSlayer.png" },
-            { nid: "Safreen", names: { en: "Safreen", cn: "萨芙琳", tw: "薩芙琳" }, thumbnail: "31_Safreen.png" },
+            // { nid: "Safreen", names: { en: "Safreen", cn: "萨芙琳", tw: "薩芙琳" }, thumbnail: "31_Safreen.png" },
             { nid: "Nornorin", names: { en: "Nornorin", cn: "诺诺琳", tw: "諾諾琳" }, thumbnail: "31_Nornorin.png" },
-            { nid: "Ilia", names: { en: "Ilia", cn: "伊莉娅", tw: "伊莉婭" }, thumbnail: "30_Ilia.png" },
+            // { nid: "Ilia", names: { en: "Ilia", cn: "伊莉娅", tw: "伊莉婭" }, thumbnail: "30_Ilia.png" },
             // { nid: "Alia", names: { en: "Alia", cn: "阿莉娅", tw: "阿莉婭" }, thumbnail: "30_Alia.png" },
             { nid: "Enya", names: { en: "Enya", cn: "恩雅", tw: "恩雅" }, thumbnail: "30_Enya.png" },
             // { nid: "MackGinzu", names: { en: "Mack&Ginzu", cn: "马克&忍者", tw: "馬克&忍者" }, thumbnail: "29_MackGinzu.png" },
@@ -98,7 +98,7 @@ var _banpick = (function () {
             { nid: "virelia", names: { en: "Virelia", cn: "薇莉娅", tw: "薇莉婭" }, thumbnail: "26_virelia.png" },
             { nid: "celica", names: { en: "Celica", cn: "赛利卡", tw: "賽利卡" }, thumbnail: "25_celica.png" },
             { nid: "ymir", names: { en: "Ymir", cn: "尤弥尔", tw: "尤彌尔" }, thumbnail: "25_ymir.png" },
-            { nid: "tabres", names: { en: "Tabres", cn: "塔布莉丝", tw: "塔佈莉絲" }, thumbnail: "24_tabres.png" },
+            // { nid: "tabres", names: { en: "Tabres", cn: "塔布莉丝", tw: "塔佈莉絲" }, thumbnail: "24_tabres.png" },
             { nid: "tyrantel", names: { en: "Tyrantel", cn: "泰兰提尔", tw: "泰蘭提爾" }, thumbnail: "24_tyrantel.png" },
             { nid: "sovereignoficeabyss", names: { en: "IceAbyss", cn: "冰渊凌御者", tw: "冰淵淩禦者" }, thumbnail: "23_sovereignoficeabyss.png" },
             // { nid: "sho", names: { en: "Sho", cn: "深町晶", tw: "深町晶" }, thumbnail: "22_sho.png" },
@@ -106,7 +106,7 @@ var _banpick = (function () {
             // { nid: "agito", names: { en: "Agito", cn: "卷岛颚人", tw: "卷島顎人" }, thumbnail: "22_agito.png" },
             // { nid: "patricia", names: { en: "Patricia", cn: "帕特里夏", tw: "帕特裏夏" }, thumbnail: "21_patricia.png" },
             // { nid: "gunn", names: { en: "Gunn", cn: "古恩", tw: "古恩" }, thumbnail: "21_gunn.png" },
-            { nid: "jayce", names: { en: "Jayce", cn: "杰斯", tw: "傑斯" }, thumbnail: "20_jayce.png" },
+            // { nid: "jayce", names: { en: "Jayce", cn: "杰斯", tw: "傑斯" }, thumbnail: "20_jayce.png" },
             { nid: "isolde", names: { en: "Isolde", cn: "伊索尔德", tw: "伊索爾德" }, thumbnail: "20_isolde.png" },
             // { nid: "hoffman", names: { en: "Hoffman", cn: "霍夫曼", tw: "霍夫曼" }, thumbnail: "19_hoffman.png" },
             { nid: "eshean", names: { en: "Eshean", cn: "艾希恩", tw: "艾希恩" }, thumbnail: "19_eshean.png" },
@@ -135,7 +135,7 @@ var _banpick = (function () {
             // { nid: "grenshiel", names: { en: "Grenshiel", cn: "格伦希尔", tw: "格倫希爾" }, thumbnail: "9_grenshiel.png" },
             // { nid: "yoaconna", names: { en: "Yoa & Conna", cn: "琼&康娜", tw: "瓊&康娜" }, thumbnail: "9_yoaconna.png" },
             { nid: "polyal", names: { en: "Polyal", cn: "波莉阿鲁", tw: "波莉阿魯" }, thumbnail: "9_polyal.png" },
-            { nid: "lugner", names: { en: "Lugner", cn: "卢古耐尔", tw: "盧古耐爾" }, thumbnail: "9_lugner.png" },
+            // { nid: "lugner", names: { en: "Lugner", cn: "卢古耐尔", tw: "盧古耐爾" }, thumbnail: "9_lugner.png" },
             // { nid: "theon", names: { en: "Theon", cn: "席恩", tw: "席恩" }, thumbnail: "9_theon.png" },
             // { nid: "riobec", names: { en: "Riobec", cn: "里奥贝克", tw: "里奧貝克" }, thumbnail: "9_riobec.png" },
             { nid: "swordoflightshadow", names: { en: "Sword of Light & Shadow", cn: "光影剑魄", tw: "光影劍魄" }, thumbnail: "9_swordoflightshadow.png" },
@@ -285,6 +285,7 @@ var _banpick = (function () {
         s = "",
         l = 0,
         u = 0,
+        actionHistory = [],
         c = [
             { target: 1, type: "ban", amt: 1, label: "first", text: { en: "Ban 1 unit from Player 1's Box", cn: "从P1 Ban 1 位人物", tw: "從P1 Ban 1 位人物" } },
             { target: 2, type: "ban", amt: 1, label: "first", text: { en: "Ban 1 unit from Player 2's Box", cn: "从P2 Ban 1 位人物", tw: "從P2 Ban 1 位人物" } },
@@ -309,8 +310,7 @@ var _banpick = (function () {
         ],
         p = { en: "Please Add a box", cn: "请添加 BOX", tw: "請添加 BOX" },
         d = { en: "Please select 15 characters for your box", cn: "请为您的BOX选择15位人物", tw: "請為您的BOX選擇15位人物" },
-        f = { en: "End of Ban/Pick", cn: "Ban/Pick 完结", tw: "Ban/Pick 完結" },
-        h = { en: "Match Map", cn: "对峙战地", tw: "對峙戰地" };
+        f = { en: "End of Ban/Pick", cn: "Ban/Pick 完结", tw: "Ban/Pick 完結" };
     function m() {
         !(function () {
             if (null === localStorage.getItem(t)) localStorage.setItem(t, "[]");
@@ -340,7 +340,6 @@ var _banpick = (function () {
                             $("#export_datatext").val("");
                         },
                     }),
-                    $("#panel_mapchoice").popup({ opacity: 0.7, transition: "all 0.3s", escape: !1, blur: !1 }),
                     b(),
                     $(".char-node").on("click", function (t) {
                         t.preventDefault(), t.stopPropagation();
@@ -407,13 +406,27 @@ var _banpick = (function () {
                     t.stopPropagation(),
                     (l = 0),
                     (u = 0),
+                    (actionHistory = []),
+                    $("#match_previous").addClass("disable"),
                     _matchStats.clearTimeline(),
                     $(".bp-sim").addClass("matched"),
                     $(".bp-sim").removeClass("active end"),
                     $(".bpchar-node").removeClass("ban pick first second third fourth fifth"),
-                    $("#match_mapcontent").empty(),
-                    $("#panel_mapchoice").popup("show"),
+                    P(),
                     $("#site_saveimage").hide();
+            }),
+            $("#match_previous").on("click", function (t) {
+                if ((t.preventDefault(), t.stopPropagation(), 0 !== actionHistory.length)) {
+                    var n = actionHistory.pop(),
+                        i = c[n.step];
+                    $(n.node).removeClass(i.type + " " + i.label), (l = n.step), (u = 0);
+                    for (var r = 0; r < actionHistory.length; r++) actionHistory[r].step === l && u++;
+                    0 === actionHistory.length && $("#match_previous").addClass("disable"),
+                        $(".bp-sim").removeClass("end").addClass("matched"),
+                        $("#site_saveimage").hide(),
+                        _matchStats.clearTimeline(),
+                        P();
+                }
             }),
             $("#site_saveimage").on("click", function (t) {
                 t.preventDefault(),
@@ -423,11 +436,6 @@ var _banpick = (function () {
                     domtoimage.toBlob(document.getElementById("pickban_site")).then(function (t) {
                         saveAs(t, "langrisser-pickban.png"), $("#boxlist_container, .button, #match_ntext").show();
                     });
-            }),
-            $(".apexmap").on("click", function (t) {
-                t.preventDefault(), t.stopPropagation();
-                var n = $(this).attr("data-type");
-                $("#match_mapcontent").html("<h4>" + h[e] + '</h4><div class="cmatchmap" data-type="' + n + '"></div>'), $("#panel_mapchoice").popup("hide"), P();
             }),
             $("#box_list").on("click", ".bn-assign1", function (t) {
                 var e = $(this).closest(".box-node").attr("data-bid");
@@ -457,8 +465,12 @@ var _banpick = (function () {
                     })(e);
             }),
             $(".bp-sim").on("click", ".bpchar-node", function (t) {
+                if (l >= c.length) return;
                 var e = c[l];
-                $(this).addClass(e.type + " " + e.label), ++u >= e.amt && ((u = 0), l++, P());
+                $(this).addClass(e.type + " " + e.label),
+                    actionHistory.push({ node: this, step: l }),
+                    $("#match_previous").removeClass("disable"),
+                    ++u >= e.amt && ((u = 0), l++, P());
             }),
             k();
     }
@@ -533,7 +545,6 @@ var _banpick = (function () {
                         (n[l] = S("p1", ".ban." + e[l])), (i[l] = S("p1", ".pick." + e[l])), (r[l] = S("p2", ".ban." + e[l])), (o[l] = S("p2", ".pick." + e[l]));
                     (t.p1 = { boxname: a.attr("data-box_name"), boxid: a.attr("data-box_bid"), bans: n, picks: i, remain: S("p1", ":not(.ban):not(.pick)") }),
                         (t.p2 = { boxname: s.attr("data-box_name"), boxid: s.attr("data-box_bid"), bans: r, picks: o, remain: S("p2", ":not(.ban):not(.pick)") }),
-                        (t.mapid = $("#match_mapcontent .cmatchmap").attr("data-type")),
                         _matchStats.createTimeline(t);
                 })();
         else {
@@ -544,6 +555,7 @@ var _banpick = (function () {
     function A() {
         (l = 0),
             (u = 0),
+            (actionHistory = []),
             (o = !1),
             (a = !1),
             $("#match_ntext").empty(),
@@ -553,7 +565,7 @@ var _banpick = (function () {
             $(".bp-sim").attr("data-box_name", ""),
             $(".bp-sim").attr("data-box_bid", ""),
             $("#box_matchp12").addClass("disable"),
-            $("#match_mapcontent").empty(),
+            $("#match_previous").addClass("disable"),
             $("#site_saveimage").hide(),
             _matchStats.clearTimeline();
     }

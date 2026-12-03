@@ -343,11 +343,11 @@ h2 {
 
 .bpmatch-container {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   grid-template-rows: auto;
-  grid-template-areas: "l r" "b b";
+  grid-template-areas: "l m r" "b b b";
   grid-row-gap: 40px;
-  grid-column-gap: 40px;
+  grid-column-gap: 10px;
 }
 
 .bpmatch-container .col-innerleft {
@@ -356,6 +356,11 @@ h2 {
 
 .bpmatch-container .col-innerright {
   grid-area: r;
+}
+
+.bpmatch-container .col-innermiddle {
+  grid-area: m;
+  align-self: center;
 }
 
 .bpmatch-container .col-innerbtm {
@@ -783,6 +788,10 @@ label.form-err {
   color: red;
 }
 
+#match_previous {
+  white-space: nowrap;
+}
+
 .disclaimer {
   float: left;
   position: absolute;
@@ -841,140 +850,6 @@ label.form-err {
   margin-bottom: 10px;
   text-transform: uppercase;
   font-size: .875rem;
-}
-
-#panel_mapchoice {
-  width: 70vw;
-  border: 1px solid grey;
-  padding: 20px;
-  background: #efefef;
-}
-
-#panel_mapchoice p {
-  margin-bottom: 10px;
-  text-transform: uppercase;
-  font-size: .875rem;
-}
-
-#panel_mapchoice .maps {
-  width: 100%;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-}
-
-#panel_mapchoice .apexmap {
-  width: 33.33%;
-  background-position: center;
-  background-size: cover;
-  background-repeat: no-repeat;
-  padding-bottom: 16%;
-  height: 0px;
-  overflow: hidden;
-  position: relative;
-  cursor: pointer;
-}
-
-#panel_mapchoice .apexmap:after {
-  width: 100%;
-  height: 100%;
-  position: absolute;
-  float: left;
-  top: 0px;
-  left: 0px;
-  content: '';
-  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
-  -webkit-transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
-  background: rgba(0, 0, 0, 0.4);
-  opacity: 0;
-}
-
-#panel_mapchoice .apexmap:hover:after {
-  opacity: 1;
-}
-
-#match_mapcontent {
-  width: 100%;
-  position: relative;
-}
-
-#match_mapcontent h4 {
-  font-size: 1.125rem;
-  margin-bottom: 10px;
-}
-
-#match_mapcontent .cmatchmap {
-  margin-bottom: 10px;
-}
-
-.cmatchmap {
-  position: relative;
-  width: 100%;
-  background-position: center;
-  background-size: cover;
-  background-repeat: no-repeat;
-  padding-bottom: 50%;
-  height: 0px;
-}
-
-.cmatchmap[data-type="1"],
-.apexmap[data-type="1"] {
-  background-image: url("../img/site_images/map-01.jpg");
-}
-
-.cmatchmap[data-type="2"],
-.apexmap[data-type="2"] {
-  background-image: url("../img/site_images/map-02.jpg");
-}
-
-.cmatchmap[data-type="3"],
-.apexmap[data-type="3"] {
-  background-image: url("../img/site_images/map-03.jpg");
-}
-
-.cmatchmap[data-type="4"],
-.apexmap[data-type="4"] {
-  background-image: url("../img/site_images/map-04.jpg");
-}
-
-.cmatchmap[data-type="5"],
-.apexmap[data-type="5"] {
-  background-image: url("../img/site_images/map-05.jpg");
-}
-
-.cmatchmap[data-type="6"],
-.apexmap[data-type="6"] {
-  background-image: url("../img/site_images/map-06.jpg");
-}
-
-.cmatchmap[data-type="7"],
-.apexmap[data-type="7"] {
-  background-image: url("../img/site_images/map-07.jpg");
-}
-
-.cmatchmap[data-type="8"],
-.apexmap[data-type="8"] {
-  background-image: url("../img/site_images/map-08.jpg");
-}
-
-.cmatchmap[data-type="9"],
-.apexmap[data-type="9"] {
-  background-image: url("../img/site_images/map-09.jpg");
-}
-
-.cmatchmap[data-type="10"],
-.apexmap[data-type="10"] {
-  background-image: url("../img/site_images/map-010.jpg");
-}
-
-.cmatchmap[data-type="11"],
-.apexmap[data-type="11"] {
-  background-image: url("../img/site_images/map-011.jpg");
-}
-
-.cmatchmap[data-type="12"],
-.apexmap[data-type="12"] {
-  background-image: url("../img/site_images/map-012.jpg");
 }
 
 #site_saveimage {
@@ -1226,9 +1101,4 @@ label.form-err {
 
 .expand .button.button-timelineec span:nth-child(1) {
   display: none;
-}
-
-.google-iframe iframe {
-  width: 1200px;
-  height: 600px;
 }
