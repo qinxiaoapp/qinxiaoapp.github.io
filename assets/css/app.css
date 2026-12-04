@@ -422,23 +422,58 @@ h2 {
 
 #char_selectlist {
   width: 100%;
-  padding: 30px;
+  padding: 15px;
   height: calc(100% - 140px);
   overflow-y: scroll;
   display: flex;
   flex-wrap: wrap;
+  align-content: flex-start;
   justify-content: center;
 }
 
 #placeholder_selectlist {
   width: 100%;
   height: calc(100% - 90px);
-  padding: 20px 30px 30px;
+  padding: 12px 15px 15px;
   overflow-y: scroll;
   display: flex;
   flex-wrap: wrap;
   align-content: flex-start;
   justify-content: center;
+}
+
+.hero-role-row {
+  flex: 0 0 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: center;
+  margin-bottom: 5px;
+}
+
+.hero-list-separator {
+  flex: 0 0 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0 10px;
+  color: #777;
+  font-size: .75rem;
+  font-weight: bold;
+  letter-spacing: .05rem;
+  text-transform: uppercase;
+}
+
+.hero-list-separator:before,
+.hero-list-separator:after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: #aaa;
+}
+
+.hero-list-separator span {
+  flex: none;
 }
 
 .box-actionlink {
@@ -459,6 +494,11 @@ h2 {
   -webkit-transition: all 0.4s cubic-bezier(0.645, 0.045, 0.355, 1);
 }
 
+.char-node,
+.placeholder-option {
+  margin: 3px;
+}
+
 .char-node .img,
 .placeholder-option .img,
 .bpchar-node .img {
@@ -471,6 +511,11 @@ h2 {
   position: relative;
   transition: all 0.4s cubic-bezier(0.645, 0.045, 0.355, 1);
   -webkit-transition: all 0.4s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+.char-node .img,
+.placeholder-option .img {
+  margin-bottom: 2px;
 }
 
 .char-node .img:after,
@@ -518,6 +563,7 @@ h2 {
 .char-node .title,
 .placeholder-option .title {
   font-size: .75rem;
+  line-height: 1.1;
   text-align: center;
   text-transform: uppercase;
 }
