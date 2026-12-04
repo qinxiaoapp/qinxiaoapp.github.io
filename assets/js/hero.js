@@ -112,7 +112,7 @@ var _banpick = (function () {
             // { nid: "hoffman", names: { en: "Hoffman", cn: "霍夫曼", tw: "霍夫曼" }, thumbnail: "19_hoffman.png" },
             { nid: "eshean", names: { en: "Eshean", cn: "艾希恩", tw: "艾希恩" }, thumbnail: "19_eshean.png" },
             { nid: "nemia", names: { en: "Nemia", cn: "奈米娅", tw: "奈米婭" }, thumbnail: "18_nemia.png" },
-            { nid: "andriole", names: { en: "Andriole", cn: "安德里奥", tw: "安德里奧" }, thumbnail: "18_andriole.png" , list: 2},
+            //{ nid: "andriole", names: { en: "Andriole", cn: "安德里奥", tw: "安德里奧" }, thumbnail: "18_andriole.png" , list: 2},
             // { nid: "apotheosis", names: { en: "Apotheosis", cn: "神降者", tw: "神降者" }, thumbnail: "17_apotheosis.png" },
             // { nid: "blackjack", names: { en: "BlackJack", cn: "杰克船长", tw: "傑克船長" }, thumbnail: "17_blackjack.png" },
             // { nid: "lina", names: { en: "Lina", cn: "莉娜", tw: "莉娜" }, thumbnail: "16_lina.png" },
@@ -191,7 +191,7 @@ var _banpick = (function () {
             // { nid: "himiko", names: { en: "Shinobibe Himiko", cn: "忍部火美子", tw: "忍部火美子" }, thumbnail: "0_himiko.png" },
             // { nid: "shibaraku", names: { en: "Tsurugibe Shibaraku", cn: "剑部武一郎", tw: "劍部武一郎" }, thumbnail: "1_shibaraku.png" },
             { nid: "hilda", names: { en: "Hilda", cn: "希尔达", tw: "希爾達" }, thumbnail: "0_hilda.png", role:"T"  },
-            { nid: "werner", names: { en: "Werner", cn: "沃尔纳", tw: "沃爾納" }, thumbnail: "0_werner.png" , list: 2},
+            //{ nid: "werner", names: { en: "Werner", cn: "沃尔纳", tw: "沃爾納" }, thumbnail: "0_werner.png" , list: 2},
             // { nid: "lolijess", names: { en: "Light of Genesis", cn: "降生之光", tw: "降生之光" }, thumbnail: "0_lolijess.png" },
             // { nid: "mariel", names: { en: "Mariel", cn: "玛丽埃尔", tw: "瑪麗埃爾" }, thumbnail: "0_mariel.png" },
             { nid: "rozenciel", names: { en: "Rozenciel", cn: "罗泽希尔", tw: "羅澤希爾" }, thumbnail: "0_rozenciel.png", role:"H" },
@@ -358,15 +358,26 @@ var _banpick = (function () {
                     var o = t.names[e];
                     return '<div class="' + i + '" data-name="' + t.nid + '"><div class="img"><img src="' + n + t.thumbnail + '"/></div><div class="title">' + o + "</div></div>";
                 }
-                function renderRoleRow(t, e) {
+                function renderRoleRow(t, e, n) {
                     if (0 === t.length) return "";
-                    for (var n = '<div class="hero-role-row">', i = 0; i < t.length; i++) n += renderHero(t[i], e);
-                    return n + "</div>";
+                    for (
+                        var r =
+                                '<div class="hero-role-row' +
+                                (n ? ' role-row-decorated" style="--role-member-width:' + 76 * t.length + 'px"' : '"') +
+                                ">" +
+                                (n ? '<div class="role-row-turtle role-row-turtle-start" aria-hidden="true"><div class="img"><img src="assets/img/site_images/turtle-row-mascot.png" alt=""/></div></div>' : "") +
+                                '<div class="hero-role-members">',
+                            i = 0;
+                        i < t.length;
+                        i++
+                    )
+                        r += renderHero(t[i], e);
+                    return r + "</div>" + (n ? '<div class="role-row-turtle role-row-turtle-end" aria-hidden="true"><div class="img"><img src="assets/img/site_images/turtle-row-mascot.png" alt=""/></div></div>' : "") + "</div>";
                 }
-                (t += renderRoleRow(primaryTanks, "char-node")),
+                (t += renderRoleRow(primaryTanks, "char-node", !0)),
                     (t += renderRoleRow(primaryHealers, "char-node")),
                     (t += renderRoleRow(primaryDps.concat(placeholderHeroes), "char-node")),
-                    (placeholderOptions += renderRoleRow(primaryTanks, "placeholder-option")),
+                    (placeholderOptions += renderRoleRow(primaryTanks, "placeholder-option", !0)),
                     (placeholderOptions += renderRoleRow(primaryHealers, "placeholder-option")),
                     (placeholderOptions += renderRoleRow(primaryDps, "placeholder-option"));
                 if (0 < secondaryHeroes.length) {
